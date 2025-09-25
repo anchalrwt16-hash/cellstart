@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>CellStart — ChronoNAD+ | Landing Mockup</title>
+
+<style>
+  :root{
+    --brand-header: #002f5c;
+    --brand-body:   #0057a6;
+    --accent:       #0e8ac6;
+    --muted:        #e9f7fb;
+    --card-bg:      #ffffff;
+    --radius:       12px;
+    --maxw:         1100px;
+  }
+
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    font-family: -apple-system, "Segoe UI", Roboto, Arial;
+    color:var(--brand-body);
+    background:linear-gradient(180deg, #fbfeff 0%, #f2fbff 100%);
+    line-height:1.45;
+  }
+
+  a{color:inherit;text-decoration:none}
+  img{max-width:100%;display:block}
+
+  .container{max-width:var(--maxw);margin:0 auto;padding:24px}
+
+  nav{
+    display:flex;align-items:center;justify-content:space-between;padding:18px 0;
+  }
+  .nav-left{display:flex;align-items:center;gap:14px}
+  .logo-wrap img{max-width:170px;height:auto}
+  .nav-links{display:flex;gap:18px;align-items:center}
+  .nav-links a{font-weight:600;color:var(--brand-header)}
+
+  .hero{
+    background: linear-gradient(120deg, rgba(0,47,92,.95) 0%, rgba(0,87,166,.88) 60%);
+    color:white;border-radius:18px;padding:40px;margin:14px 0 36px;
+    box-shadow: 0 8px 30px rgba(5,30,60,.12);
+  }
+  .hero-inner{display:grid;grid-template-columns:1fr 420px;gap:32px;align-items:center}
+  .hero h1{font-size:clamp(26px,4vw,40px);margin-bottom:12px;color:#fff;font-weight:700}
+  .hero p.lead{font-size:clamp(15px,2vw,18px);margin-bottom:20px;max-width:650px}
+  .cta-row{display:flex;gap:12px;flex-wrap:wrap}
+  .btn{
+    padding:12px 20px;border-radius:999px;font-weight:700;cursor:pointer;
+    background:linear-gradient(90deg,#ffd07a,#ff7a00); color:#08202b;
+    box-shadow:0 6px 18px rgba(255,122,0,.18);border:none;
+  }
+  .btn.secondary{
+    background:transparent;border:2px solid rgba(255,255,255,.18);color:#fff;
+    box-shadow:none;
+  }
+  .product-card{background:rgba(255,255,255,0.06);border-radius:14px;padding:18px;
+    border:1px solid rgba(255,255,255,.06);text-align:center}
+  .product-name{font-weight:800;color:#fff;margin-bottom:6px}
+  .product-sub{color:rgba(255,255,255,.85);font-size:14px;margin-bottom:14px}
+
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:20px}
+  .card{background:var(--card-bg);padding:20px;border-radius:12px;
+    box-shadow:0 8px 20px rgba(3,20,40,.06);color:var(--brand-header)}
+  .card h3{font-size:18px;margin-bottom:8px}
+  .card p{font-size:14px;color:#334a63}
+
+  .science{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:center;
+    background:linear-gradient(180deg,#f6fcff,#ffffff);padding:18px;border-radius:12px;
+    border:1px solid rgba(0,47,92,.04)}
+  .chart{background:white;padding:18px;border-radius:8px;box-shadow:0 6px 16px rgba(2,30,60,.04)}
+  .chart svg{width:100%;height:220px}
+  .flow{display:flex;align-items:center;gap:14px;flex-wrap:wrap;justify-content:center;padding:14px 0}
+  .step{background:linear-gradient(180deg,#eaf8ff,#dff6ff);padding:12px 18px;border-radius:999px;
+    color:var(--brand-header);font-weight:700;border:1px solid rgba(0,47,92,.06)}
+  .arrow{font-size:22px;color:var(--brand-body);opacity:.7}
+
+  footer{padding:28px 0;text-align:center;color:#23435f;font-size:14px}
+  .muted{color:#6f93a8;font-size:14px}
+  .small{font-size:13px;color:#567189}
+  .center{text-align:center}
+
+  @media (max-width:980px){
+    .hero-inner{grid-template-columns:1fr}
+    .cards{grid-template-columns:repeat(2,1fr)}
+    .science{grid-template-columns:1fr}
+    .chart svg{height:200px}
+  }
+  @media (max-width:650px){
+    .cards{grid-template-columns:1fr}
+    .nav-links{display:none}
+    .logo-wrap img{max-width:140px}
+    .hero{padding:28px}
+  }
+</style>
+</head>
+<body>
+
+<div class="container">
+  <!-- NAV -->
+  <nav>
+    <div class="nav-left">
+      <div class="logo-wrap">
+        <img src="cellstart-logo.jpeg" alt="CellStart Logo" />
+      </div>
+      <div><div style="font-size:12px;color:#0b3a57">Clinically-backed</div></div>
+    </div>
+    <div class="nav-links">
+      <a href="#features">Benefits</a>
+      <a href="#science">Science</a>
+      <a href="#how">How It Works</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div>
+        <h1>Unlock your cellular potential with <span style="color:#ffd27a">ChronoNAD+</span></h1>
+        <p class="lead">Restore cellular energy and vitality. ChronoNAD+ is a daily NAD+ support designed to help you feel more vibrant and energized as you age.</p>
+        <div class="cta-row">
+          <button class="btn" onclick="scrollToId('features')">Shop Now</button>
+          <a class="btn secondary" href="#science">Learn the Science</a>
+        </div>
+      </div>
+      <div>
+        <div class="product-card">
+          <img src="chronoNAD.jpeg" alt="ChronoNAD+ Bottle" style="max-width:200px;margin:0 auto 10px">
+          <div class="product-name">ChronoNAD+</div>
+          <div class="product-sub">Daily NAD+ support • Helps restore cellular energy</div>
+          <button class="btn" onclick="scrollToId('contact')">Get a Sample</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BENEFITS -->
+  <section id="features">
+    <h2 style="color:var(--brand-header);margin-bottom:12px">Why NAD+ is your cellular fuel</h2>
+    <div class="cards">
+      <div class="card"><h3>⚡ Energy Production</h3><p>NAD+ converts food into usable energy for every cell.</p></div>
+      <div class="card"><h3>🧬 DNA Repair</h3><p>Supports natural processes that fix damaged DNA and keep cells healthy.</p></div>
+      <div class="card"><h3>🛡️ Cellular Defense</h3><p>Activates longevity pathways that help cells resist stress and aging.</p></div>
+    </div>
+  </section>
+
+  <!-- SCIENCE -->
+  <section id="science" style="margin-top:40px">
+    <div class="science">
+      <div>
+        <h3>The science of cellular energy</h3>
+        <p>NAD+ levels decline up to ~65% by middle age. ChronoNAD+ helps restore those levels and support energy and repair.</p>
+        <div class="chart">
+          <svg viewBox="0 0 520 220">
+            <line x1="40" y1="190" x2="500" y2="190" stroke="#dbeef8"/>
+            <text x="40" y="208" font-size="12">20s</text>
+            <text x="160" y="208" font-size="12">30s-40s</text>
+            <text x="300" y="208" font-size="12">50s-60s</text>
+            <text x="420" y="208" font-size="12">70+</text>
+            <rect x="58" y="90" width="70" height="100" rx="6" fill="#0e8ac6"/>
+            <rect x="186" y="120" width="70" height="70" rx="6" fill="#1f78b4"/>
+            <rect x="326" y="145" width="70" height="45" rx="6" fill="#2c63a8"/>
+            <rect x="446" y="165" width="30" height="25" rx="6" fill="#163a63"/>
+          </svg>
+        </div>
+      </div>
+      <div>
+        <h3>How ChronoNAD+ helps</h3>
+        <div class="flow">
+          <div class="step">Resveratrol</div><div class="arrow">→</div>
+          <div class="step">Activates genes</div><div class="arrow">→</div>
+          <div class="step">Boosts NAD+</div><div class="arrow">→</div>
+          <div class="step">Cellular health</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" style="margin-top:40px">
+    <div style="background:#fff;padding:18px;border-radius:12px;border:1px solid rgba(0,47,92,.1);text-align:center">
+      <h3 style="color:var(--brand-header)">Stay in the loop</h3>
+      <p class="small">Subscribe for updates and product launches from CellStart.</p>
+      <form onsubmit="event.preventDefault();subscribe()" style="margin-top:12px">
+        <input id="email" type="email" placeholder="Your email address" required
+               style="padding:12px 14px;border-radius:999px;border:1px solid #cfe7f7;min-width:220px">
+        <button class="btn" type="submit">Subscribe</button>
+      </form>
+      <div id="subMsg" class="small muted" style="margin-top:8px;display:none">Thanks — you're subscribed (mock).</div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div style="display:flex;flex-direction:column;align-items:center;gap:10px">
+      <img src="IMG_2267.jpeg" alt="CellStart Logo" style="max-width:120px">
+      <div class="small muted">© 2025 CellStart — Mockup landing page for assignment</div>
+    </div>
+  </footer>
+</div>
+
+<script>
+  function scrollToId(id){const el=document.getElementById(id);if(el)el.scrollIntoView({behavior:'smooth'});}
+  function subscribe(){document.getElementById('subMsg').style.display='block';}
+</script>
+
+</body>
+</html>
